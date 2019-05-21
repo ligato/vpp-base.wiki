@@ -28,5 +28,7 @@ Welcome to the vpp-base wiki!
 | `ligato/vpp-base:XX.YY.3-gabcdef-debug` | specific VPP version built |
 
 ### Images with special purpose
-- `ligato/vpp-base:xxx-deb`: scratch-based image with _.deb_ packages only
-- `ligato/vpp-base:xxx-api`: VPP API json files from `/usr/share/vpp/api`
+|Image Tag|VPP Source|
+|---|---|
+| `ligato/vpp-base:xxx-deb` | scratch-based image with _.deb_ packages only |
+| `ligato/vpp-base:xxx-api` | VPP API json files from `/usr/share/vpp/api` |
