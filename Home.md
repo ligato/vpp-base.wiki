@@ -10,5 +10,5 @@ Welcome to the vpp-base wiki!
 ## Published Images
 |Image Tag|Description|
 |---|---|
-| `ligato/vpp-base:latest` | build from **master** repo (**master** branch) |
-| `ligato/vpp-base:XXYY` | build from **XXYY** repo (**stable/XXYY** branch) |
+| `ligato/vpp-base:latest` | build from **master** repo (master branch) |
+| `ligato/vpp-base:XXYY` | build from **XXYY** repo (stable/XXYY branch) |
