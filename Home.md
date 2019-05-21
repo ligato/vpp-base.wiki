@@ -7,8 +7,19 @@ Welcome to the vpp-base wiki!
 - provide docker images with VPP
 - allow building custom images with specific VPP version quickly
 
-## Published Images
-|Image Tag|Description|
+## VPP Versions
+|Image Tag|VPP Source|
 |---|---|
-| `ligato/vpp-base:latest` | build from **master** repo (master branch) |
-| `ligato/vpp-base:XXYY` | build from **XXYY** repo (stable/XXYY branch) |
+| `ligato/vpp-base:latest` | VPP installed from **master** repo (master branch) |
+| `ligato/vpp-base:XXYY` | VPP installed from **XXYY** repo (stable/XXYY branch) |
+| `ligato/vpp-base:XX.YY.3-gabcdef` | specific VPP version installed |
+
+## VPP Build
+|Image Tag|VPP Source|
+|---|---|
+| `ligato/vpp-base:latest-debug` | VPP built from **master** branch |
+| `ligato/vpp-base:XXYY-debug` | VPP built from **stable/XXYY** branch |
+| `ligato/vpp-base:XX.YY.3-gabcdef-debug` | specific VPP version built |
+
+###
+- `ligato/vpp-base:xxx-deb`: scratch-based image with _.deb_ packages only
