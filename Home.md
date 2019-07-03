@@ -1,6 +1,6 @@
 ## Project Goals
-- provide docker images with VPP
-- allow building custom images with specific VPP version quickly
+- provide docker images with installed VPP
+- allow building custom images with specific VPP version
 
 ## Image Versions
 - VPP installed from packagecloud.io with all related packages - provided as default image
