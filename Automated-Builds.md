@@ -1,6 +1,7 @@
 ## DockerHub - Automated Builds
 
-https://cloud.docker.com/repository/docker/ofabry/vpp-base/builds
+- https://hub.docker.com/r/ofabry/vpp-base/builds
+- https://cloud.docker.com/repository/docker/ofabry/vpp-base/builds
 
 
 ## Trigger Builds
